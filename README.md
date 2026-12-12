@@ -7,12 +7,12 @@ This project shows how Docker Compose deploys both Catalog and Order microservic
 
 **Catalog Service**
 - Port: 8081
-- Docker image: `ghcr.io/nandita010/cicd1-catalog-service1:lab8`
+- Docker image: ![img.png](img.png)
 - Uses an H2 database with a persistent volume.
 
 **Order Service**
 - Port: 8082
-- Docker image: `ghcr.io/nandita010/cicd1-order-service-lab1:lab8`
+- Docker image: ![img_1.png](img_1.png)
 - Uses OpenFeign to communicate with Catalog.
 
 ## How to Run
